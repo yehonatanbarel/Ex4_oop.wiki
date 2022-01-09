@@ -23,6 +23,6 @@ We also did a resizable GUI visualization with pygame so we could see in real ti
 
 ![level_zero](https://user-images.githubusercontent.com/79272744/148693992-58948b5e-7f5d-46b3-8e5a-69e02574b2dd.gif)
 
-
-
+## results:
+![results](https://i.ibb.co/9qTLgcY/score.jpg)
 
