@@ -1,20 +1,18 @@
 Welcome to our wiki python project on Ex4.In this project We built the Pokemon game.
-In this wiki page, we will elaborate on the algorithms that work on the graph, and also illustrate the game resizable GUI with [pygame]
+In this wiki page, we will elaborate on the algorithms that work on the graph, and also illustrate the game resizable GUI with **pygame**
 
 Authors:
->Yehonatan Barel
->
 >Nadav Moyal
+>
+>Yehonatan Barel
 
-## The algorithms:
+## In order to find the ideal situation for each agent in the game to find the appropriate Pokemon to which we will send it, We first had to find out on which edge of the graph is each agent and each Pokemon and since it is a directed graph we also checked on which side it is based on its type. Then we used the **Dijkstra algorithm** to find the **shortest path**.
+#### We run on all the pokemons and for each one we check if there was a free agent we could send him to the pokemon. If such an agent does exist, we have activated the **Dijkstra algorithm** so we could find the agent the **shortest path** in order to reach the Pokemon.
 #### Details of the algorithms that operate on the weighted directed graphs.
-#### In this project we focused on 3 algorithmic operations that operate on the graphs.
- 
+
 >##### `shortest_path()`: Returns the shortest path from node id1 to node id2 using [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra's_algorithm) .
 >##### 
->
->##### `TSP()`: Finds the shortest path that visits all the nodes in the list using [Depth-first search algorithm (DFS)](https://en.wikipedia.org/wiki/Depth-first_search).
->##### `centerPoint()`: Finds the node that has the shortest distance to it's farthest node using hat distance that [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra's_algorithm) returns. 
+ 
 
 
 
