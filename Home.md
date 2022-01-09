@@ -1,6 +1,6 @@
 ![Pokemon_icon](https://user-images.githubusercontent.com/79272744/148688292-072e42a1-86b1-471b-a2f9-1a20844f9e48.png)
 
-## Welcome to our wiki python project on Ex4.In this project We built the Pokemon game.
+## Welcome to our wiki python project on Ex4. In this project We built the Pokemon game.
 In this wiki page, we will elaborate on the algorithms that work on the graph, and also illustrate the game resizable GUI with **pygame**
 
 Authors:
