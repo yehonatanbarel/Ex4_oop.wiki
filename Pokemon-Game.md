@@ -10,7 +10,7 @@ Authors:
 
 ## In order to find the ideal situation for each agent in the game to find the appropriate Pokemon to which we will send it, We first had to find out on which edge of the graph is each agent and each Pokemon and since it is a directed graph we also checked on which side it is based on its type. Then we used the **Dijkstra algorithm** to find the **shortest path**.
 #### We run on all the pokemons and for each one we check if there was a free agent we could send him to the pokemon. If such an agent does exist, we have activated the **Dijkstra algorithm** so we could find the agent the **shortest path** in order to reach the Pokemon.
-#### More Details about the algorithm you can find [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra's_algorithm).
+## More Details about the algorithm you can find [Dijkstra's algorithm](https://en.wikipedia.org/wiki/Dijkstra's_algorithm).
 
 ## We also did a resizable GUI visualization with pygame so we could see in real time the movemet of the agent towards the Pokemon according to the algorithm we built.  
  
